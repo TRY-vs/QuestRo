@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="ext/assets/logo.png" alt="QUESTRO" width="128" />
+</p>
+
 # QUESTRO
 
 إضافة متصفح (Manifest V3) بتساعد في إكمال مهام Discord Quests بعد قبولها، حسب وصف الإضافة في `ext/manifest.json`. النسخة الحالية: **2.9.3**.
