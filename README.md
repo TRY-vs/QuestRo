@@ -6,18 +6,8 @@ A Manifest V3 browser extension that assists in completing Discord Quests when a
 
 ## المطورون الأساسيون / Main Developers
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="docs/images/mazen-profile.jpg" alt="Mazen" width="220" /><br />
-      <a href="https://github.com/TRY-vs"><strong>@TRY-vs</strong></a> — Mazen
-    </td>
-    <td align="center">
-      <img src="docs/images/lnmx-profile.jpg" alt="lnmx7" width="220" /><br />
-      <a href="https://github.com/lnmx7"><strong>@lnmx7</strong></a>
-    </td>
-  </tr>
-</table>
+- **Mazen** ([@TRY-vs](https://github.com/TRY-vs)) — Discord: `_x7a` — [osspro.codnex.xyz](https://osspro.codnex.xyz/)
+- **lnmx7** ([@lnmx7](https://github.com/lnmx7)) — Discord: `.x6w` — [lnmxapp.com](https://lnmxapp.com)
 
 ## لقطة من الواجهة / Screenshot
 
