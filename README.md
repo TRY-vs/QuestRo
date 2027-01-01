@@ -42,3 +42,5 @@ A Manifest V3 browser extension that assists in completing Discord Quests when a
 - The `ext/` folder is the extension root and contains `manifest.json`.
 - Deploy/recovery helpers live at the repo root: `README_DEPLOY.md`, `RECOVERY_README.txt`, `VERIFY_INTEGRITY.py`, `RESTORE_FROM_ORIGINAL.py`.
 - Copyright is reserved by its holders; see `ext/COPYRIGHT.txt`.
+
+# Powered by Oss
