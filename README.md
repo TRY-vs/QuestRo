@@ -10,7 +10,7 @@ A Manifest V3 browser extension that assists in completing Discord Quests when a
 
 ## المطورون الأساسيون / Main Developers
 
-- **Mazen** ([@TRY-vs](https://github.com/TRY-vs)) — Discord: `_x7a` — [osspro.codnex.xyz](https://darkdesite.vercel.app/)
+- **Mazen** ([@TRY-vs](https://github.com/TRY-vs)) — Discord: `_x7a` — [Portfolio](https://darkdesite.vercel.app/)
 - **lnmx7** ([@lnmx7](https://github.com/lnmx7)) — Discord: `.x6w` — [lnmxapp.com](https://lnmxapp.com)
 
 ## لقطة من الواجهة / Screenshot
