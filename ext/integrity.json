@@ -39,23 +39,23 @@
     },
     {
       "path": "ext/cs.js",
-      "size": 96975,
-      "sha256": "d0e101b2bf1aec3fdf3553dd83b06b39c7a48ec52e1543195e5ca1ad414d986e"
+      "size": 104634,
+      "sha256": "b70a083edc6e4c99e968b4882aca093bdfd155453e1b89ed37f044e00e27d6fc"
     },
     {
       "path": "ext/license-client.js",
-      "size": 29300,
-      "sha256": "7aaf1b5c7daa1ec62c2b2d2150e82808941170857be6e8cbafec88ea227b16cb"
+      "size": 28856,
+      "sha256": "8aa44725b027c301dca8a3abc0fc45e5523ac6cc502d028bc849156c09017878"
     },
     {
       "path": "ext/manifest.json",
       "size": 2077,
-      "sha256": "d2cc4e6f2b37eed2fdab36ea72f29e4fac97358fa6886b8aa66384d0e0e16688"
+      "sha256": "c2de5671db23f401bedbc73dc929469cb72501e59a6d17b2f94886e629e00812"
     },
     {
       "path": "ext/news-sw.js",
-      "size": 18058,
-      "sha256": "c6d26fbc3d207018481ba8d06800b3c20ef120d884d093a3e07812172ee4a629"
+      "size": 17274,
+      "sha256": "8749920d485a2bb618a608ef6986062efa0fd26859f8c461cc73bb42cc92f8a4"
     },
     {
       "path": "ext/of.html",
@@ -74,8 +74,8 @@
     },
     {
       "path": "ext/options.js",
-      "size": 24767,
-      "sha256": "1eafaae160bddf001d0a8663dfaa3782c77a4ddfba0a9008638f797b1ea728d5"
+      "size": 24275,
+      "sha256": "234dae76f7bd78b95c70fca9b90a269c0a760dca0647462b463ea1768c424d21"
     },
     {
       "path": "ext/QUESTRO.css",
@@ -84,8 +84,8 @@
     },
     {
       "path": "ext/QUESTRO.js",
-      "size": 787919,
-      "sha256": "1564cffac8f830cd0879391a53d2289f095f4ed9a5be1c6c6420aecc3bdbe28a"
+      "size": 789090,
+      "sha256": "c85d985adc00f8931ef75c4704d49d52898ae73fd984395cbadc1e849eea124d"
     },
     {
       "path": "ext/rr.json",
@@ -99,13 +99,13 @@
     },
     {
       "path": "ext/ui.css",
-      "size": 30877,
-      "sha256": "b9526564babd68948ea844211c32ff8ab85a14858727b34ece24fbb0cd55f17d"
+      "size": 31092,
+      "sha256": "f6d8455b854113363176616f8ea5ecffd872782c47d1a7280475bd2b837a736b"
     },
     {
       "path": "ext/ui.js",
-      "size": 154383,
-      "sha256": "f379072a735279e3cf9bc6b9444f51d92ebefdf33ff06c7028849e13a58de9c6"
+      "size": 159463,
+      "sha256": "c7cc7cde7e76fc1b2e98ed96ddcdef5db1bf4ee9c8ba16f688350f3d4912dc23"
     }
   ]
 }

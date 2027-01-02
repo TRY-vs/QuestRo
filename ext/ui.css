@@ -293,9 +293,10 @@ html[data-qro-maint] #qro-ui [dir=ltr] .qro-widget-slot .QUESTRO-accept-all::aft
 #qro-ui .qro-widget-slot .QUESTRO-update-row{display:none!important}
 #qro-ui header button.qro-bell{position:relative;flex-shrink:0}
 #qro-ui .qro-bell-badge{position:absolute;top:-5px;inset-inline-end:-5px;min-width:16px;height:16px;padding:0 4px;border-radius:999px;background:#ff5c6c;color:#fff;font-size:10px;font-weight:700;line-height:16px;text-align:center;pointer-events:none}
-#qro-ui .qro-bell-panel{position:absolute;top:56px;inset-inline:8px;z-index:5;max-height:min(320px,60vh);overflow:auto;background:var(--s);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px #000c;padding:10px;display:flex;flex-direction:column;gap:8px}
+#qro-ui .qro-bell-panel{position:relative;z-index:1;flex-shrink:0;max-height:min(300px,45vh);overflow:auto;overscroll-behavior:contain;background:#10131a;border-bottom:1px solid var(--line);box-shadow:inset 0 -12px 18px -14px #000;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
 #qro-ui .qro-bell-panel[hidden]{display:none!important}
-#qro-ui .qro-bell-head{font-weight:700;text-align:start}
+#qro-ui .qro-bell-head{font-weight:700;text-align:start;display:flex;align-items:center;justify-content:space-between;gap:8px}
+#qro-ui button.qro-bell-close{min-height:28px;width:28px;padding:0;border:0;background:none;color:var(--dim);font-size:13px}
 #qro-ui .qro-bell-empty{color:var(--dim);text-align:center;padding:8px 0}
 #qro-ui .qro-bell-item{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:start}
 #qro-ui .qro-bell-title{font-weight:700}
