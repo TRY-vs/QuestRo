@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "QUESTRO",
-  "version": "2.9.3",
+  "version": "2.9.13",
   "minimum_chrome_version": "111",
   "description": "Automatically assists in completing Discord Quests when accepted. By lnmx (Kiwi Browser compatibility build)",
   "permissions": [
@@ -14,7 +14,7 @@
     "https://discord.com/*",
     "https://canary.discord.com/*",
     "https://ptb.discord.com/*",
-    "http://78.154.103.16/*"
+    "https://api.lnmxapp.com/*"
   ],
   "action": {
     "default_icon": {
@@ -42,17 +42,6 @@
         "https://canary.discord.com/*",
         "https://ptb.discord.com/*"
       ],
-      "js": [
-        "license-gate.js"
-      ],
-      "run_at": "document_start"
-    },
-    {
-      "matches": [
-        "https://discord.com/*",
-        "https://canary.discord.com/*",
-        "https://ptb.discord.com/*"
-      ],
       "css": [
         "QUESTRO.css",
         "ui.css"
@@ -74,18 +63,6 @@
       ],
       "world": "MAIN",
       "run_at": "document_start"
-    },
-    {
-      "matches": [
-        "https://discord.com/*",
-        "https://canary.discord.com/*",
-        "https://ptb.discord.com/*"
-      ],
-      "js": [
-        "hook.js"
-      ],
-      "world": "MAIN",
-      "run_at": "document_start"
     }
   ],
   "declarative_net_request": {
@@ -100,11 +77,9 @@
   "web_accessible_resources": [
     {
       "resources": [
-        "assets/flags/*",
         "assets/icons/*",
         "assets/logo.png",
         "QUESTRO.css",
-        "options.html",
         "assets/dev.png"
       ],
       "matches": [

@@ -245,3 +245,45 @@ html[data-questro-gate]:not([data-questro-gate=ok]) .QUESTRO-widget{display:none
 #qro-ui .qro-widget-slot .QUESTRO-accept-all::before,#qro-ui .qro-widget-slot .QUESTRO-claim-all::before,#qro-ui .qro-widget-slot .QUESTRO-pause::before,#qro-ui .qro-widget-slot .QUESTRO-pause.is-paused::before,#qro-ui .qro-widget-slot .qp-stat::before,#qro-ui .qro-widget-slot .qp-stat.qp-stat-queued::before,#qro-ui .qro-widget-slot .qp-stat.qp-stat-done::before,#qro-ui .qro-widget-slot .qp-stat.qp-stat-active::before,#qro-ui .qro-widget-slot .qp-stat.qp-stat-fail::before,#qro-ui .qro-mode .qro-seg button:first-child::before,#qro-ui .qro-mode .qro-seg button:last-child::before{content:""!important;display:inline-block!important;position:static!important;width:15px!important;height:15px!important;flex-shrink:0;margin-inline-end:6px;background:currentColor!important;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
 #qro-ui .qro-widget-slot .QUESTRO-claim-all svg,#qro-ui .qro-widget-slot .QUESTRO-pause svg{display:none!important}
 #qro-ui .qro-widget-slot .qp-stat::before{margin:0 0 2px!important;width:18px!important;height:18px!important}
+
+/* Start/Stop toggle */
+#qro-ui .qro-widget-slot .QUESTRO-header-actions>.QUESTRO-pause{display:none!important}
+html[data-qro-running] #qro-ui .qro-widget-slot .QUESTRO-header-actions>.QUESTRO-accept-all{background:#ff8a1f!important;border-color:#ff8a1f!important;color:#000!important;font-size:0!important}
+html[data-qro-running] #qro-ui .qro-widget-slot .QUESTRO-accept-all::before{width:16px!important;height:16px!important;--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='2' width='12' height='12' rx='2'/%3E%3C/svg%3E")}
+html[data-qro-running] #qro-ui .qro-widget-slot .QUESTRO-accept-all::after{content:"إيقاف";font-size:17px}
+html[data-qro-running] #qro-ui [dir=ltr] .qro-widget-slot .QUESTRO-accept-all::after{content:"Stop"}
+
+#__questro_license_overlay__{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:16px;pointer-events:none;direction:rtl;font:14px/1.7 system-ui,"Segoe UI",Tahoma,sans-serif}
+#__questro_license_overlay__ .qg-card{--qg:#5865f2;pointer-events:auto;box-sizing:border-box;width:min(360px,100%);max-height:90vh;overflow:auto;padding:24px 20px 16px;text-align:center;color:#f2f3f5;background:#232428;border:1px solid #3f4147;border-top:4px solid var(--qg);border-radius:16px;box-shadow:0 16px 48px #000b;animation:qg-in .18s ease-out}
+#__questro_license_overlay__ .qg-warn{--qg:#f0b232}#__questro_license_overlay__ .qg-bad{--qg:#f23f43}#__questro_license_overlay__ .qg-info{--qg:#80848e}
+#__questro_license_overlay__ .qg-icon{width:52px;height:52px;margin:0 auto 12px;display:grid;place-items:center;border-radius:50%;font-size:24px;font-weight:700;color:var(--qg);background:color-mix(in srgb,var(--qg) 18%,transparent)}
+#__questro_license_overlay__ .qg-title{font-size:18px;font-weight:700}
+#__questro_license_overlay__ .qg-text{margin-top:6px;color:#b5bac1;white-space:pre-wrap;overflow-wrap:anywhere}
+#__questro_license_overlay__ .qg-row{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+#__questro_license_overlay__ .qg-btn{display:block;width:100%;box-sizing:border-box;margin:0;padding:10px;border:0;border-radius:8px;background:#4e5058;color:#fff;font:600 14px system-ui,sans-serif;text-decoration:none;cursor:pointer}
+#__questro_license_overlay__ .qg-main{background:#5865f2}
+#__questro_license_overlay__ .qg-quiet{background:none;color:#b5bac1}
+#__questro_license_overlay__ .qg-btn:disabled{opacity:.6;cursor:wait}
+#__questro_license_overlay__ .qg-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.qg-item{margin-top:6px;padding:10px 12px;background:#2b2d31;border-inline-start:3px solid #5865f2;border-radius:8px}
+@keyframes qg-in{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:600px){#__questro_license_overlay__{align-items:flex-end;padding:10px}}
+@media(prefers-reduced-motion:reduce){#__questro_license_overlay__ .qg-card{animation:none}}
+
+/* 2.9.9: one Start/Stop button */
+.QUESTRO-claim-all,#qro-ui .qro-widget-slot .QUESTRO-pause,#qro-ui .qro-widget-slot .QUESTRO-refresh{display:none!important}
+#qro-ui .qro-widget-slot .QUESTRO-header-actions{grid-template-columns:1fr!important}
+#qro-ui .qro-widget-slot .QUESTRO-header-actions>.QUESTRO-accept-all{grid-column:1/-1!important;font-size:0!important;background:#248046!important;border-color:#248046!important;color:#fff!important;border-radius:12px!important;min-height:52px!important}
+#qro-ui .qro-widget-slot .QUESTRO-accept-all>*{display:none!important}
+#qro-ui .qro-widget-slot .QUESTRO-accept-all::after{content:"تشغيل";font:700 17px system-ui,sans-serif}
+#qro-ui [dir=ltr] .qro-widget-slot .QUESTRO-accept-all::after{content:"Start"}
+html[data-qro-running] #qro-ui .qro-widget-slot .QUESTRO-header-actions>.QUESTRO-accept-all{background:#da373c!important;border-color:#da373c!important}
+html[data-qro-running] #qro-ui .qro-widget-slot .QUESTRO-accept-all::after{content:"إيقاف"}
+html[data-qro-running] #qro-ui [dir=ltr] .qro-widget-slot .QUESTRO-accept-all::after{content:"Stop"}
+#qro-ui header .qro-reload{font-size:19px}
+
+/* 2.9.12: start button under maintenance */
+html[data-qro-maint] #qro-ui .qro-widget-slot .QUESTRO-header-actions>.QUESTRO-accept-all{background:repeating-linear-gradient(135deg,#ff8a1f 0 14px,#f77f0e 14px 28px)!important;border-color:#ff8a1f!important;color:#1f1000!important;cursor:not-allowed!important;opacity:1!important;filter:none!important;transform:none!important}
+html[data-qro-maint] #qro-ui .qro-widget-slot .QUESTRO-accept-all::before{width:19px!important;height:19px!important;--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M14.7%206.3a1%201%200%200%200%200%201.4l1.6%201.6a1%201%200%200%200%201.4%200l3.8-3.8a6%206%200%200%201-7.9%207.9l-6.9%206.9a2.1%202.1%200%200%201-3-3l6.9-6.9a6%206%200%200%201%207.9-7.9l-3.8%203.8z%27/%3E%3C/svg%3E")}
+html[data-qro-maint] #qro-ui .qro-widget-slot .QUESTRO-accept-all::after{content:"تحت الصيانة"!important;font:700 17px system-ui,sans-serif!important}
+html[data-qro-maint] #qro-ui [dir=ltr] .qro-widget-slot .QUESTRO-accept-all::after{content:"Under Maintenance"!important}

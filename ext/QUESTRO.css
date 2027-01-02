@@ -1640,3 +1640,8 @@
     min-height: 44px;
   }
 }
+
+/* v2.9.4: hide the unused mute/speaker button of the always-awake control */
+#qp-alwaysawake-mute {
+  display: none !important;
+}

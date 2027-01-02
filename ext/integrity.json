@@ -3,11 +3,6 @@
   "scope": "all files under ext/ except ext/integrity.json",
   "files": [
     {
-      "path": "ext/AI_NOTES.md",
-      "size": 2907,
-      "sha256": "da8be280f2b83942414ebf482a47d33c5043ac9887675bed691b7216737c69fe"
-    },
-    {
       "path": "ext/assets/dev.png",
       "size": 18009,
       "sha256": "8bff3673f507861213c3ccdc36ff0483dfef9d80bd699e344e0a82ff584e2bf9"
@@ -44,23 +39,23 @@
     },
     {
       "path": "ext/cs.js",
-      "size": 39931,
-      "sha256": "0872bf55631bb2775f7236661b171c22d7002c3c1ae1de06030a27f756fd826a"
+      "size": 104469,
+      "sha256": "f28d287525d590dfa4360094cd9e15d0a5b808f88c60972fb3e2b774bf1940f0"
     },
     {
       "path": "ext/license-client.js",
-      "size": 29422,
-      "sha256": "fbc763200e1ad82780cec4677f81b84e9a51854defd78d018af0fecc4f6a911f"
-    },
-    {
-      "path": "ext/license-gate.js",
-      "size": 5607,
-      "sha256": "45a8d3881747bf2d258eb12faecf2a08df15b8dbae679ffba1ca128760e7de36"
+      "size": 29300,
+      "sha256": "7aaf1b5c7daa1ec62c2b2d2150e82808941170857be6e8cbafec88ea227b16cb"
     },
     {
       "path": "ext/manifest.json",
-      "size": 2601,
-      "sha256": "690d3b0a5da9218b491bcdf3f07e9653fcedb018a0a5a99e87f1b5784e372f02"
+      "size": 2077,
+      "sha256": "bb6cb5508ae64e695c11f7938eec5e41d25b526f862c2fc8ca8cfd0f5271a757"
+    },
+    {
+      "path": "ext/news-sw.js",
+      "size": 17721,
+      "sha256": "8e469f0cd135a26c1a2553ae37b157d482ffa8cdbf3dfb0dc5e57d0385abcab7"
     },
     {
       "path": "ext/of.html",
@@ -74,28 +69,28 @@
     },
     {
       "path": "ext/options.html",
-      "size": 10022,
-      "sha256": "e1d815c3b4f0d3911f3d5b953b8d516abbd6947f21284a535fbc281148fb396b"
+      "size": 7449,
+      "sha256": "8317338b39ca4b346b4b46bbaa5aeb24d9cec1c78c82df114bdb77225fddaab4"
+    },
+    {
+      "path": "ext/options.js",
+      "size": 25744,
+      "sha256": "2e36d9646b5ec7fcf1a071924440243164fc47d0b0333d00c108902d5805dd3e"
     },
     {
       "path": "ext/QUESTRO.css",
-      "size": 32984,
-      "sha256": "a316bf248aea94d80e07eaba195b2b0e9ada10ddda2fd04b3a97a4f96bd8a9d8"
+      "size": 33116,
+      "sha256": "c6ae30cbc007ea81eadf0f1be2608ef8d64416b9810ebec12f7c696951c86139"
     },
     {
       "path": "ext/QUESTRO.js",
-      "size": 758299,
-      "sha256": "8c34534b1117917766e1e11352c525bd8c45e9c47e4f2ffbdd1c3ac50711e082"
+      "size": 788315,
+      "sha256": "bb125099d7a95bd87bd8a7a79c01b0ff8371c677985a745e96d64f7ec9bdcd9d"
     },
     {
       "path": "ext/rr.json",
       "size": 939,
       "sha256": "f64e32deecce9bdf89585751205068bd713b115956895285d1711054ee403bc9"
-    },
-    {
-      "path": "ext/SECURITY.md",
-      "size": 3413,
-      "sha256": "fe6288738e92ffcd43de213e5896ef110b9ba02cebda1a0cb5628a4e96f1c753"
     },
     {
       "path": "ext/sw.js",
@@ -104,23 +99,13 @@
     },
     {
       "path": "ext/ui.css",
-      "size": 24196,
-      "sha256": "96dac0b6abff3dc88ed7b2f84483491a95de3d37334a0dba862f7df54d8c7277"
+      "size": 29549,
+      "sha256": "ac2a22013d0c98aa53001bc0bc4ead121b7c4959d6e3953774e0d7d6e023b087"
     },
     {
       "path": "ext/ui.js",
-      "size": 74979,
-      "sha256": "fe8d93ff8d1c276b935f3767c97bf7d2e10cc81ccbdc5965dc2f9ffc96432399"
-    },
-    {
-      "path": "ext/news-sw.js",
-      "size": 3200,
-      "sha256": "4c88c4121a04a4ca6c477545dcd8e4a2cbbff640762b1439c8ebef3674e9396f"
-    },
-    {
-      "path": "ext/hook.js",
-      "size": 375,
-      "sha256": "6b89b2a86d126e4ad296e582bdc6eda3feb06f49aff5904ae678c7fe9f8a8dc5"
+      "size": 134418,
+      "sha256": "eed4998b5bafab74286cebd3baf742d4aa30e4cfd95277c49c70d6ed7441ed2f"
     }
   ]
 }

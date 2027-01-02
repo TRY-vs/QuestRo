@@ -104,6 +104,7 @@
   }
   button.save:hover { background: #4752c4; }
   .footer { text-align: center; color: #555; font-size: 11px; margin-top: 24px; }
+  .row:has(#cooldown), .row:has([data-key="autoClaimEnabled"]) { display: none; }
 </style>
 </head>
 <body>
@@ -192,63 +193,6 @@
   <div class="footer">QUESTRO by lnmx · v<span id="ver"></span> · lnmx@lnmxapp.com</div>
 </div>
 
-<script>
-  const KEYS = ["autoAcceptEnabled","autoClaimEnabled","sequentialMode","humanLikeEnabled","notifyCompleted","notifyCaptcha","claimCooldownMs","acceptDelayMs","jitterMs"];
-  const defaults = { autoAcceptEnabled: true, autoClaimEnabled: false, sequentialMode: false, humanLikeEnabled: true, notifyCompleted: true, notifyCaptcha: true, claimCooldownMs: 5000, acceptDelayMs: 2000, jitterMs: 400 };
-
-  function load() {
-    chrome.storage.local.get(defaults, (s) => {
-      document.querySelectorAll(".toggle").forEach((t) => {
-        const key = t.dataset.key;
-        let val = s[key];
-        if (t.dataset.invert) val = !val;
-        t.classList.toggle("on", !!val);
-      });
-      const cd = document.getElementById("cooldown");
-      cd.value = (s.claimCooldownMs||5000)/1000;
-      document.getElementById("cooldown-val").textContent = cd.value + "s";
-      const ad = document.getElementById("acceptdelay");
-      ad.value = (s.acceptDelayMs||2000)/1000;
-      document.getElementById("acceptdelay-val").textContent = ad.value + "s";
-      const jt = document.getElementById("jitter");
-      jt.value = s.jitterMs || 400;
-      document.getElementById("jitter-val").textContent = jt.value + "ms";
-    });
-  }
-
-  document.querySelectorAll(".toggle").forEach((t) => {
-    t.addEventListener("click", () => t.classList.toggle("on"));
-  });
-  document.getElementById("cooldown").addEventListener("input", (e) => {
-    document.getElementById("cooldown-val").textContent = e.target.value + "s";
-  });
-  document.getElementById("acceptdelay").addEventListener("input", (e) => {
-    document.getElementById("acceptdelay-val").textContent = e.target.value + "s";
-  });
-  document.getElementById("jitter").addEventListener("input", (e) => {
-    document.getElementById("jitter-val").textContent = e.target.value + "ms";
-  });
-
-  document.getElementById("save").addEventListener("click", () => {
-    const out = {};
-    document.querySelectorAll(".toggle").forEach((t) => {
-      const key = t.dataset.key;
-      let val = t.classList.contains("on");
-      if (t.dataset.invert) val = !val;
-      out[key] = val;
-    });
-    out.claimCooldownMs = Number(document.getElementById("cooldown").value) * 1000;
-    out.acceptDelayMs = Number(document.getElementById("acceptdelay").value) * 1000;
-    out.jitterMs = Number(document.getElementById("jitter").value);
-    chrome.storage.local.set(out, () => {
-      const st = document.getElementById("status");
-      st.textContent = "✓ Settings saved";
-      setTimeout(() => st.textContent = "", 2500);
-    });
-  });
-
-  try { document.getElementById("ver").textContent = chrome.runtime.getManifest().version; } catch {}
-  load();
-</script>
+<script src="options.js"></script>
 </body>
 </html>
