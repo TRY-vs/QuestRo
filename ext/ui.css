@@ -287,3 +287,17 @@ html[data-qro-maint] #qro-ui .qro-widget-slot .QUESTRO-header-actions>.QUESTRO-a
 html[data-qro-maint] #qro-ui .qro-widget-slot .QUESTRO-accept-all::before{width:19px!important;height:19px!important;--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M14.7%206.3a1%201%200%200%200%200%201.4l1.6%201.6a1%201%200%200%200%201.4%200l3.8-3.8a6%206%200%200%201-7.9%207.9l-6.9%206.9a2.1%202.1%200%200%201-3-3l6.9-6.9a6%206%200%200%201%207.9-7.9l-3.8%203.8z%27/%3E%3C/svg%3E")}
 html[data-qro-maint] #qro-ui .qro-widget-slot .QUESTRO-accept-all::after{content:"تحت الصيانة"!important;font:700 17px system-ui,sans-serif!important}
 html[data-qro-maint] #qro-ui [dir=ltr] .qro-widget-slot .QUESTRO-accept-all::after{content:"Under Maintenance"!important}
+
+/* Updates bell in the panel header (replaces the in-body news banner) */
+#qro-ui [data-qfeed]{display:none!important}
+#qro-ui .qro-widget-slot .QUESTRO-update-row{display:none!important}
+#qro-ui header button.qro-bell{position:relative;flex-shrink:0}
+#qro-ui .qro-bell-badge{position:absolute;top:-5px;inset-inline-end:-5px;min-width:16px;height:16px;padding:0 4px;border-radius:999px;background:#ff5c6c;color:#fff;font-size:10px;font-weight:700;line-height:16px;text-align:center;pointer-events:none}
+#qro-ui .qro-bell-panel{position:absolute;top:56px;inset-inline:8px;z-index:5;max-height:min(320px,60vh);overflow:auto;background:var(--s);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px #000c;padding:10px;display:flex;flex-direction:column;gap:8px}
+#qro-ui .qro-bell-panel[hidden]{display:none!important}
+#qro-ui .qro-bell-head{font-weight:700;text-align:start}
+#qro-ui .qro-bell-empty{color:var(--dim);text-align:center;padding:8px 0}
+#qro-ui .qro-bell-item{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:start}
+#qro-ui .qro-bell-title{font-weight:700}
+#qro-ui .qro-bell-text{opacity:.85;white-space:pre-wrap;word-break:break-word}
+#qro-ui a.qro-bell-link{display:inline-flex;min-height:30px;margin-top:6px;color:var(--kw);border-color:var(--line)}

@@ -39,8 +39,8 @@
     },
     {
       "path": "ext/cs.js",
-      "size": 104469,
-      "sha256": "f28d287525d590dfa4360094cd9e15d0a5b808f88c60972fb3e2b774bf1940f0"
+      "size": 96975,
+      "sha256": "d0e101b2bf1aec3fdf3553dd83b06b39c7a48ec52e1543195e5ca1ad414d986e"
     },
     {
       "path": "ext/license-client.js",
@@ -50,12 +50,12 @@
     {
       "path": "ext/manifest.json",
       "size": 2077,
-      "sha256": "bb6cb5508ae64e695c11f7938eec5e41d25b526f862c2fc8ca8cfd0f5271a757"
+      "sha256": "d2cc4e6f2b37eed2fdab36ea72f29e4fac97358fa6886b8aa66384d0e0e16688"
     },
     {
       "path": "ext/news-sw.js",
-      "size": 17721,
-      "sha256": "8e469f0cd135a26c1a2553ae37b157d482ffa8cdbf3dfb0dc5e57d0385abcab7"
+      "size": 18058,
+      "sha256": "c6d26fbc3d207018481ba8d06800b3c20ef120d884d093a3e07812172ee4a629"
     },
     {
       "path": "ext/of.html",
@@ -74,8 +74,8 @@
     },
     {
       "path": "ext/options.js",
-      "size": 25744,
-      "sha256": "2e36d9646b5ec7fcf1a071924440243164fc47d0b0333d00c108902d5805dd3e"
+      "size": 24767,
+      "sha256": "1eafaae160bddf001d0a8663dfaa3782c77a4ddfba0a9008638f797b1ea728d5"
     },
     {
       "path": "ext/QUESTRO.css",
@@ -84,8 +84,8 @@
     },
     {
       "path": "ext/QUESTRO.js",
-      "size": 788315,
-      "sha256": "bb125099d7a95bd87bd8a7a79c01b0ff8371c677985a745e96d64f7ec9bdcd9d"
+      "size": 787919,
+      "sha256": "1564cffac8f830cd0879391a53d2289f095f4ed9a5be1c6c6420aecc3bdbe28a"
     },
     {
       "path": "ext/rr.json",
@@ -99,13 +99,13 @@
     },
     {
       "path": "ext/ui.css",
-      "size": 29549,
-      "sha256": "ac2a22013d0c98aa53001bc0bc4ead121b7c4959d6e3953774e0d7d6e023b087"
+      "size": 30877,
+      "sha256": "b9526564babd68948ea844211c32ff8ab85a14858727b34ece24fbb0cd55f17d"
     },
     {
       "path": "ext/ui.js",
-      "size": 134418,
-      "sha256": "eed4998b5bafab74286cebd3baf742d4aa30e4cfd95277c49c70d6ed7441ed2f"
+      "size": 154383,
+      "sha256": "f379072a735279e3cf9bc6b9444f51d92ebefdf33ff06c7028849e13a58de9c6"
     }
   ]
 }

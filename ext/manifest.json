@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "QUESTRO",
-  "version": "2.9.13",
+  "version": "2.9.14",
   "minimum_chrome_version": "111",
   "description": "Automatically assists in completing Discord Quests when accepted. By lnmx (Kiwi Browser compatibility build)",
   "permissions": [

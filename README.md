@@ -4,9 +4,9 @@
 
 # QUESTRO
 
-إضافة متصفح (Manifest V3) بتساعد في إكمال مهام Discord Quests بعد قبولها، حسب وصف الإضافة في `ext/manifest.json`. النسخة الحالية: **2.9.13**.
+إضافة متصفح (Manifest V3) بتساعد في إكمال مهام Discord Quests بعد قبولها، حسب وصف الإضافة في `ext/manifest.json`. النسخة الحالية: **2.9.14**.
 
-A Manifest V3 browser extension that assists in completing Discord Quests when accepted, per the description in `ext/manifest.json`. Current version: **2.9.13**.
+A Manifest V3 browser extension that assists in completing Discord Quests when accepted, per the description in `ext/manifest.json`. Current version: **2.9.14**.
 
 ## المطورون الأساسيون / Main Developers
 
